@@ -4,6 +4,7 @@ I tend to have a restless mind, always seeking new things to learn, innovate, or
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=armandcv&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=armandcv&layout=compact&hide_title=true&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=armandcv&layout=compact&hide_title=true&theme=dark_github)
 <!--
 **armandcv/armandcv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
