@@ -1,6 +1,8 @@
-# Hey welcome to my hub! My name is Armando
+# Hey welcome to my hub! My name is Armando 👋🏽
 
-I tend to have a restless mind, always seeking new things to learn, innovate, or invent.
+I tend to have a restless mind, always seeking new things to learn, innovate, or invent. ✨🧠🤓
+
+Linux systems administrator and developer of solutions for production environments. 🐧 $>_
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=armandcv&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
